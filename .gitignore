@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/*_before_hashfix.json
+results/p03_rows*.npy
+results/*.log

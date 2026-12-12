@@ -1,0 +1,47 @@
+{
+ "1.00": {
+  "n_action_decisions": 114,
+  "n_admitted": 19,
+  "false_safe": 0.2631578947368421,
+  "coverage": 0.7368421052631579,
+  "impact": 6.428820906517406,
+  "crit": 0.6193579523813905,
+  "actions": 3.8
+ },
+ "0.99": {
+  "n_action_decisions": 134,
+  "n_admitted": 19,
+  "false_safe": 0.15789473684210525,
+  "coverage": 0.8421052631578947,
+  "impact": 6.092994827466707,
+  "crit": 0.6182786020990878,
+  "actions": 4.466666666666667
+ },
+ "0.97": {
+  "n_action_decisions": 134,
+  "n_admitted": 19,
+  "false_safe": 0.0,
+  "coverage": 1.0,
+  "impact": 6.092994827466707,
+  "crit": 0.6182786020990878,
+  "actions": 4.466666666666667
+ },
+ "0.95": {
+  "n_action_decisions": 135,
+  "n_admitted": 19,
+  "false_safe": 0.0,
+  "coverage": 1.0,
+  "impact": 6.397334839838247,
+  "crit": 0.5949166819446544,
+  "actions": 4.5
+ },
+ "0.90": {
+  "n_action_decisions": 137,
+  "n_admitted": 20,
+  "false_safe": 0.0,
+  "coverage": 1.0,
+  "impact": 6.436580079731842,
+  "crit": 0.5825964271697791,
+  "actions": 4.566666666666666
+ }
+}
