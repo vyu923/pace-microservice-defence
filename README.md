@@ -52,6 +52,10 @@ python3 draw_sensitivity.py --draws 15          # 15 independent incident draws 
 python3 e4_calibration.py --seeds 10            # conservative admission (about 1 min)
 python3 e5_cost.py --scales 0.5 1.0 1.5         # action-cost sensitivity (about 8 min)
 python3 e3_credit.py --seeds 10 --gammas 0 20 50 --mask strict   # credit term (about 2 min)
+python3 run_mini.py --minutes 40 --decision-dt 15 --out ../results/dt15   # decision epoch sweep (Section 7.2)
+python3 run_mini.py --minutes 40 --decision-dt 30 --out ../results/dt30
+python3 run_mini.py --minutes 40 --decision-dt 60 --out ../results/dt60
+python3 aggregate_e1.py ../results/dt15 ../results/dt30 ../results/dt60
 ```
 
 Each writes a JSON file under `results/` and prints its own verdict table.

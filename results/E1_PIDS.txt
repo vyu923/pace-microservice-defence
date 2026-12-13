@@ -1,0 +1,4 @@
+E1 decision-cadence runs — started 2026-12-13
+PID 5499  dt15  -> dt15_summary.json / dt15_table.md / dt15.log
+PID 5509  dt30  -> dt30_summary.json / dt30_table.md / dt30.log
+PID 5519  dt60  -> dt60_summary.json / dt60_table.md / dt60.log
