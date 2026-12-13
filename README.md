@@ -1,6 +1,6 @@
 # PACE — business-continuity constrained response for microservice defence
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140174.svg)](https://doi.org/10.5281/zenodo.25140174)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140173.svg)](https://doi.org/10.5281/zenodo.25140173)
 
 Reproduction package for the manuscript
 
